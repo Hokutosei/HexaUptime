@@ -5,7 +5,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/az.hexabase.com.ico",
     "slug": "hexabase-staging-login",
     "status": "down",
-    "uptime": "43.28%",
+    "uptime": "43.26%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -14,9 +14,10 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 602,
+    "timeYear": 600,
     "dailyMinutesDown": {
-      "2026-12-27": 179,
+      "2026-12-28": 212,
+      "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -379,8 +380,7 @@
       "2026-01-01": 1440,
       "2025-12-31": 1440,
       "2025-12-30": 1440,
-      "2025-12-29": 1440,
-      "2025-12-28": 1440
+      "2025-12-29": 1440
     }
   },
   {
@@ -389,7 +389,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/az-api.hexabase.com.ico",
     "slug": "hexabase-staging-api",
     "status": "down",
-    "uptime": "32.28%",
+    "uptime": "32.27%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -398,9 +398,10 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 592,
+    "timeYear": 591,
     "dailyMinutesDown": {
-      "2026-12-27": 179,
+      "2026-12-28": 212,
+      "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -763,8 +764,7 @@
       "2026-01-01": 1440,
       "2025-12-31": 1440,
       "2025-12-30": 1440,
-      "2025-12-29": 1440,
-      "2025-12-28": 1440
+      "2025-12-29": 1440
     }
   },
   {
@@ -773,20 +773,21 @@
     "icon": "https://icons.duckduckgo.com/ip3/community.hexabase.com.ico",
     "slug": "community-site",
     "status": "down",
-    "uptime": "83.30%",
+    "uptime": "83.27%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "6.13%",
-    "time": 689,
-    "timeDay": 44,
-    "timeWeek": 50,
-    "timeMonth": 50,
-    "timeYear": 471,
+    "uptimeYear": "5.85%",
+    "time": 688,
+    "timeDay": 74,
+    "timeWeek": 53,
+    "timeMonth": 51,
+    "timeYear": 467,
     "dailyMinutesDown": {
       "2026-01-04": 17,
       "2026-01-05": 29,
-      "2026-12-27": 179,
+      "2026-12-28": 212,
+      "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -1138,7 +1139,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/az-hxg.hexabase.com.ico",
     "slug": "apicore-service",
     "status": "down",
-    "uptime": "42.72%",
+    "uptime": "42.70%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -1149,7 +1150,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-27": 179,
+      "2026-12-28": 212,
+      "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -1512,8 +1514,7 @@
       "2026-01-01": 1440,
       "2025-12-31": 1440,
       "2025-12-30": 1440,
-      "2025-12-29": 1440,
-      "2025-12-28": 1440
+      "2025-12-29": 1440
     }
   },
   {
@@ -1522,7 +1523,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/az-hxg.hexabase.com.ico",
     "slug": "linker-api-service",
     "status": "down",
-    "uptime": "42.83%",
+    "uptime": "42.81%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -1533,7 +1534,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-27": 179,
+      "2026-12-28": 212,
+      "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -1896,8 +1898,7 @@
       "2026-01-01": 1440,
       "2025-12-31": 1440,
       "2025-12-30": 1440,
-      "2025-12-29": 1440,
-      "2025-12-28": 1440
+      "2025-12-29": 1440
     }
   }
 ]
